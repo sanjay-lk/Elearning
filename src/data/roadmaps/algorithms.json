@@ -1,0 +1,66 @@
+{
+  "subjectId": "algorithms",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Algorithm Analysis",
+      "description": "Time and space complexity",
+      "topics": [
+        {"id": "complexity-intro", "title": "Introduction to Complexity", "description": "Big O, Big Theta, Big Omega notation.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "time-complexity", "title": "Time Complexity", "description": "Analyzing algorithm running time and best/worst cases.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "space-complexity", "title": "Space Complexity", "description": "Memory usage analysis of algorithms.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "asymptotic-analysis", "title": "Asymptotic Analysis", "description": "Understanding growth rates and algorithm efficiency.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "recurrence", "title": "Recurrence Relations", "description": "Solving recurrence relations using various methods.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Divide and Conquer",
+      "description": "Problem-solving using divide and conquer",
+      "topics": [
+        {"id": "divide-conquer", "title": "Divide and Conquer Strategy", "description": "Understanding the divide and conquer paradigm.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "merge-sort-algo", "title": "Merge Sort", "description": "Divide and conquer sorting algorithm.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "quick-sort-algo", "title": "Quick Sort", "description": "Efficient sorting using partitioning.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "binary-search-algo", "title": "Binary Search", "description": "Searching in sorted arrays using divide and conquer.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "closest-pair", "title": "Closest Pair Problem", "description": "Finding closest pair of points using D&C.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Greedy Algorithms",
+      "description": "Greedy strategy for optimization",
+      "topics": [
+        {"id": "greedy-intro", "title": "Greedy Strategy", "description": "Understanding greedy algorithms and their properties.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "activity-selection", "title": "Activity Selection", "description": "Scheduling problems using greedy approach.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "huffman-coding", "title": "Huffman Coding", "description": "Data compression using greedy algorithm.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "minimum-spanning-tree", "title": "Minimum Spanning Tree", "description": "Kruskal's and Prim's algorithms.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "shortest-path", "title": "Shortest Path Algorithms", "description": "Dijkstra's and Bellman-Ford algorithms.", "difficulty": "Intermediate", "estimatedTime": 65, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Dynamic Programming",
+      "description": "Optimization using memoization",
+      "topics": [
+        {"id": "dp-intro-algo", "title": "DP Introduction", "description": "Memoization, tabulation, and optimal substructure.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "dp-fibonacci", "title": "Fibonacci with DP", "description": "Classic DP example.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "dp-knapsack-algo", "title": "0/1 Knapsack", "description": "Solving knapsack problem with DP.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "dp-lcs", "title": "Longest Common Subsequence", "description": "LCS problem using dynamic programming.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "dp-edit-distance", "title": "Edit Distance", "description": "String transformation using DP.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Graph Algorithms",
+      "description": "Advanced graph algorithms",
+      "topics": [
+        {"id": "graph-representation", "title": "Graph Representation", "description": "Adjacency matrix, adjacency list, and edge list.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "graph-traversal-algo", "title": "Graph Traversal", "description": "BFS and DFS implementations.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "topological-sort", "title": "Topological Sort", "description": "Ordering nodes in directed acyclic graphs.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "strongly-connected", "title": "Strongly Connected Components", "description": "Kosaraju's and Tarjan's algorithms.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "max-flow", "title": "Maximum Flow", "description": "Ford-Fulkerson and Edmonds-Karp algorithms.", "difficulty": "Advanced", "estimatedTime": 65, "resources": []}
+      ]
+    }
+  ]
+}
+

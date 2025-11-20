@@ -1,0 +1,33 @@
+[
+  {
+    "question": "What is the time complexity of accessing an element in an array by index?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": 0,
+    "explanation": "Array access by index is O(1) because arrays store elements in contiguous memory locations, allowing direct address calculation."
+  },
+  {
+    "question": "What is the time complexity of inserting an element at the beginning of an array?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": 1,
+    "explanation": "Inserting at the beginning requires shifting all existing elements, resulting in O(n) time complexity."
+  },
+  {
+    "question": "Which of the following is NOT a characteristic of arrays?",
+    "options": ["Fixed size", "Contiguous memory", "Dynamic resizing", "Index-based access"],
+    "answer": 2,
+    "explanation": "Arrays have fixed size and cannot dynamically resize. Dynamic arrays (like vectors) can resize but regular arrays cannot."
+  },
+  {
+    "question": "What is the index of the first element in an array?",
+    "options": ["0", "1", "-1", "Depends on language"],
+    "answer": 0,
+    "explanation": "In most programming languages (C, Java, JavaScript, Python), array indices start at 0."
+  },
+  {
+    "question": "What happens when you try to access an array element at an invalid index?",
+    "options": ["Returns null", "Returns undefined", "Throws an error", "Returns 0"],
+    "answer": 2,
+    "explanation": "Accessing an invalid index typically throws an ArrayIndexOutOfBoundsException or similar error, depending on the language."
+  }
+]
+

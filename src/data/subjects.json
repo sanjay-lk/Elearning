@@ -1,0 +1,73 @@
+[
+  {
+    "id": "dsa",
+    "title": "Data Structures & Algorithms",
+    "description": "Master fundamental data structures and algorithms to solve complex problems efficiently.",
+    "icon": "📊",
+    "color": "blue"
+  },
+  {
+    "id": "os",
+    "title": "Operating Systems",
+    "description": "Learn about process management, memory, file systems, and system architecture.",
+    "icon": "💻",
+    "color": "green"
+  },
+  {
+    "id": "dbms",
+    "title": "Database Management Systems",
+    "description": "Understand database design, SQL, normalization, and transaction management.",
+    "icon": "🗄️",
+    "color": "purple"
+  },
+  {
+    "id": "cn",
+    "title": "Computer Networks",
+    "description": "Explore network protocols, TCP/IP, routing, and network security.",
+    "icon": "🌐",
+    "color": "indigo"
+  },
+  {
+    "id": "algorithms",
+    "title": "Algorithms",
+    "description": "Deep dive into algorithm design, complexity analysis, and optimization techniques.",
+    "icon": "⚡",
+    "color": "orange"
+  },
+  {
+    "id": "oops",
+    "title": "Object-Oriented Programming",
+    "description": "Learn OOP principles: classes, inheritance, polymorphism, and design patterns.",
+    "icon": "🔷",
+    "color": "red"
+  },
+  {
+    "id": "se",
+    "title": "Software Engineering",
+    "description": "Software development lifecycle, design patterns, testing, and project management.",
+    "icon": "🛠️",
+    "color": "teal"
+  },
+  {
+    "id": "ml",
+    "title": "Machine Learning Basics",
+    "description": "Introduction to ML concepts, supervised learning, and neural networks.",
+    "icon": "🤖",
+    "color": "pink"
+  },
+  {
+    "id": "web",
+    "title": "Web Development Fundamentals",
+    "description": "HTML, CSS, JavaScript, React, and modern web development practices.",
+    "icon": "🌍",
+    "color": "yellow"
+  },
+  {
+    "id": "ca",
+    "title": "Computer Architecture",
+    "description": "CPU design, memory hierarchy, instruction sets, and computer organization.",
+    "icon": "🔧",
+    "color": "gray"
+  }
+]
+

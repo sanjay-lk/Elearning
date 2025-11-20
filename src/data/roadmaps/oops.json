@@ -1,0 +1,66 @@
+{
+  "subjectId": "oops",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "OOP Fundamentals",
+      "description": "Core object-oriented concepts",
+      "topics": [
+        {"id": "oop-intro", "title": "Introduction to OOP", "description": "What is OOP, advantages, and programming paradigms.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "classes-objects", "title": "Classes and Objects", "description": "Defining classes, creating objects, and instance variables.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "encapsulation", "title": "Encapsulation", "description": "Data hiding, access modifiers, and getters/setters.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "constructors", "title": "Constructors", "description": "Default, parameterized, and copy constructors.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "methods", "title": "Methods and Functions", "description": "Method overloading, static methods, and method parameters.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Inheritance",
+      "description": "Code reuse through inheritance",
+      "topics": [
+        {"id": "inheritance-intro", "title": "Inheritance Basics", "description": "Parent-child classes, IS-A relationship.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "types-inheritance", "title": "Types of Inheritance", "description": "Single, multiple, multilevel, and hierarchical inheritance.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "method-overriding", "title": "Method Overriding", "description": "Polymorphism through runtime method resolution.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "super-keyword", "title": "Super Keyword", "description": "Accessing parent class members and constructors.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "abstract-classes", "title": "Abstract Classes", "description": "Abstract methods and classes, partial implementation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Polymorphism",
+      "description": "Runtime and compile-time polymorphism",
+      "topics": [
+        {"id": "polymorphism-intro", "title": "Polymorphism Introduction", "description": "What is polymorphism and its types.", "difficulty": "Intermediate", "estimatedTime": 35, "resources": []},
+        {"id": "runtime-polymorphism", "title": "Runtime Polymorphism", "description": "Method overriding and dynamic method dispatch.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "compile-polymorphism", "title": "Compile-time Polymorphism", "description": "Method overloading and operator overloading.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "interfaces", "title": "Interfaces", "description": "Defining interfaces, implementation, and multiple inheritance.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "virtual-functions", "title": "Virtual Functions", "description": "Virtual methods and late binding.", "difficulty": "Advanced", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Advanced OOP",
+      "description": "Advanced object-oriented concepts",
+      "topics": [
+        {"id": "static-members", "title": "Static Members", "description": "Static variables, methods, and blocks.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "final-keyword", "title": "Final Keyword", "description": "Final classes, methods, and variables.", "difficulty": "Intermediate", "estimatedTime": 35, "resources": []},
+        {"id": "nested-classes", "title": "Nested Classes", "description": "Inner classes, static nested classes, and local classes.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "exception-handling", "title": "Exception Handling", "description": "Try-catch blocks, custom exceptions, and error handling.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "generics", "title": "Generics", "description": "Type parameters, generic classes, and methods.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Design Patterns",
+      "description": "Common OOP design patterns",
+      "topics": [
+        {"id": "patterns-intro", "title": "Design Patterns Introduction", "description": "What are design patterns and their importance.", "difficulty": "Intermediate", "estimatedTime": 35, "resources": []},
+        {"id": "singleton", "title": "Singleton Pattern", "description": "Ensuring only one instance of a class exists.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "factory", "title": "Factory Pattern", "description": "Creating objects without specifying exact classes.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "observer", "title": "Observer Pattern", "description": "One-to-many dependency between objects.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "strategy", "title": "Strategy Pattern", "description": "Defining family of algorithms and making them interchangeable.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []}
+      ]
+    }
+  ]
+}
+

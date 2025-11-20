@@ -1,0 +1,66 @@
+{
+  "subjectId": "dbms",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Database Fundamentals",
+      "description": "Introduction to databases and data models",
+      "topics": [
+        {"id": "db-intro", "title": "Introduction to Databases", "description": "What is a database, DBMS, and advantages of database systems.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "data-models", "title": "Data Models", "description": "Relational, hierarchical, and network data models.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "er-model", "title": "ER Model", "description": "Entity-Relationship diagrams, entities, attributes, and relationships.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "relational-model", "title": "Relational Model", "description": "Tables, keys, constraints, and relational algebra.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "sql-basics", "title": "SQL Basics", "description": "SELECT, INSERT, UPDATE, DELETE statements.", "difficulty": "Beginner", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Database Design",
+      "description": "Normalization and schema design",
+      "topics": [
+        {"id": "normalization", "title": "Normalization", "description": "1NF, 2NF, 3NF, BCNF, and database normalization process.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "functional-dependencies", "title": "Functional Dependencies", "description": "Understanding FDs and their role in normalization.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "schema-design", "title": "Schema Design", "description": "Best practices for designing efficient database schemas.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "indexing", "title": "Indexing", "description": "B-tree, hash indexes, and index optimization.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "query-optimization", "title": "Query Optimization", "description": "Query execution plans and optimization techniques.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Advanced SQL",
+      "description": "Complex queries and database operations",
+      "topics": [
+        {"id": "joins", "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL OUTER joins.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "subqueries", "title": "Subqueries", "description": "Nested queries, correlated subqueries, and EXISTS clause.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "aggregation", "title": "Aggregation Functions", "description": "GROUP BY, HAVING, COUNT, SUM, AVG functions.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "views", "title": "Views and Triggers", "description": "Creating views, stored procedures, and database triggers.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "transactions", "title": "Transactions", "description": "ACID properties, transaction management, and concurrency.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Transaction Management",
+      "description": "Concurrency control and recovery",
+      "topics": [
+        {"id": "concurrency", "title": "Concurrency Control", "description": "Lock-based protocols, two-phase locking, and deadlocks.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "serializability", "title": "Serializability", "description": "Conflict serializability and view serializability.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []},
+        {"id": "recovery", "title": "Recovery Systems", "description": "Log-based recovery, checkpoints, and failure recovery.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "timestamp", "title": "Timestamp Ordering", "description": "Timestamp-based concurrency control protocols.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []},
+        {"id": "multiversion", "title": "Multiversion Concurrency", "description": "MVCC and snapshot isolation.", "difficulty": "Advanced", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Advanced Topics",
+      "description": "Distributed databases and NoSQL",
+      "topics": [
+        {"id": "distributed-db", "title": "Distributed Databases", "description": "Distributed database architecture and replication.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "nosql", "title": "NoSQL Databases", "description": "Document, key-value, column-family, and graph databases.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "data-warehousing", "title": "Data Warehousing", "description": "OLAP, data cubes, and ETL processes.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []},
+        {"id": "big-data", "title": "Big Data", "description": "Hadoop, MapReduce, and distributed file systems.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "security", "title": "Database Security", "description": "Access control, encryption, and SQL injection prevention.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,241 @@
+{
+  "subjectId": "os",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Introduction to Operating Systems",
+      "description": "Basic concepts and OS architecture",
+      "topics": [
+        {
+          "id": "os-overview",
+          "title": "OS Overview",
+          "description": "What is an operating system, its functions, and types.",
+          "difficulty": "Beginner",
+          "estimatedTime": 30,
+          "resources": []
+        },
+        {
+          "id": "os-structure",
+          "title": "OS Structure",
+          "description": "Monolithic, microkernel, and hybrid kernel architectures.",
+          "difficulty": "Beginner",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "system-calls",
+          "title": "System Calls",
+          "description": "Interface between user programs and OS kernel.",
+          "difficulty": "Beginner",
+          "estimatedTime": 35,
+          "resources": []
+        },
+        {
+          "id": "process-concept",
+          "title": "Process Concept",
+          "description": "Understanding processes, process states, and PCB.",
+          "difficulty": "Beginner",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "process-scheduling",
+          "title": "Process Scheduling",
+          "description": "CPU scheduling algorithms: FCFS, SJF, Round Robin.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Process Management",
+      "description": "Process synchronization and communication",
+      "topics": [
+        {
+          "id": "threads",
+          "title": "Threads",
+          "description": "Multithreading, thread models, and thread libraries.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "process-synchronization",
+          "title": "Process Synchronization",
+          "description": "Race conditions, critical sections, and synchronization primitives.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "deadlocks",
+          "title": "Deadlocks",
+          "description": "Deadlock conditions, detection, prevention, and avoidance.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "semaphores",
+          "title": "Semaphores",
+          "description": "Binary and counting semaphores, mutex, and their usage.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "monitors",
+          "title": "Monitors",
+          "description": "High-level synchronization construct for process coordination.",
+          "difficulty": "Advanced",
+          "estimatedTime": 40,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Memory Management",
+      "description": "Memory allocation and virtual memory",
+      "topics": [
+        {
+          "id": "memory-basics",
+          "title": "Memory Basics",
+          "description": "Memory hierarchy, RAM, cache, and storage devices.",
+          "difficulty": "Beginner",
+          "estimatedTime": 35,
+          "resources": []
+        },
+        {
+          "id": "paging",
+          "title": "Paging",
+          "description": "Paging mechanism, page tables, and address translation.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "segmentation",
+          "title": "Segmentation",
+          "description": "Memory segmentation and its advantages over paging.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "virtual-memory",
+          "title": "Virtual Memory",
+          "description": "Virtual memory concept, demand paging, and page replacement.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "page-replacement",
+          "title": "Page Replacement Algorithms",
+          "description": "FIFO, LRU, Optimal, and other page replacement strategies.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "File Systems",
+      "description": "File organization and storage management",
+      "topics": [
+        {
+          "id": "file-concept",
+          "title": "File Concept",
+          "description": "File attributes, operations, and file types.",
+          "difficulty": "Beginner",
+          "estimatedTime": 30,
+          "resources": []
+        },
+        {
+          "id": "directory-structure",
+          "title": "Directory Structure",
+          "description": "Single-level, two-level, and tree-structured directories.",
+          "difficulty": "Beginner",
+          "estimatedTime": 35,
+          "resources": []
+        },
+        {
+          "id": "file-allocation",
+          "title": "File Allocation Methods",
+          "description": "Contiguous, linked, and indexed allocation strategies.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "disk-scheduling",
+          "title": "Disk Scheduling",
+          "description": "FCFS, SSTF, SCAN, C-SCAN disk scheduling algorithms.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "disk-management",
+          "title": "Disk Management",
+          "description": "Disk formatting, boot blocks, and bad block handling.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 40,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "I/O Systems and Security",
+      "description": "Input/output management and system security",
+      "topics": [
+        {
+          "id": "io-hardware",
+          "title": "I/O Hardware",
+          "description": "I/O devices, controllers, and device drivers.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "io-subsystem",
+          "title": "I/O Subsystem",
+          "description": "Kernel I/O subsystem, buffering, and caching.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "protection",
+          "title": "System Protection",
+          "description": "Access control, authentication, and authorization mechanisms.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "security",
+          "title": "System Security",
+          "description": "Threats, attacks, and security measures in operating systems.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "linux-case-study",
+          "title": "Linux Case Study",
+          "description": "Linux kernel architecture, process management, and file system.",
+          "difficulty": "Advanced",
+          "estimatedTime": 60,
+          "resources": []
+        }
+      ]
+    }
+  ]
+}
+

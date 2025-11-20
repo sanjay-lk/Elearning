@@ -1,0 +1,66 @@
+{
+  "subjectId": "web",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "HTML & CSS Fundamentals",
+      "description": "Building web pages",
+      "topics": [
+        {"id": "html-basics", "title": "HTML Basics", "description": "HTML structure, tags, attributes, and semantic HTML.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "css-basics", "title": "CSS Basics", "description": "Selectors, properties, box model, and styling.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "css-layout", "title": "CSS Layout", "description": "Flexbox, Grid, positioning, and responsive design.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "forms", "title": "HTML Forms", "description": "Form elements, validation, and form handling.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "css-advanced", "title": "Advanced CSS", "description": "Animations, transitions, and CSS preprocessors.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "JavaScript Fundamentals",
+      "description": "Programming with JavaScript",
+      "topics": [
+        {"id": "js-basics", "title": "JavaScript Basics", "description": "Variables, data types, operators, and control flow.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "functions", "title": "Functions", "description": "Function declarations, arrow functions, and closures.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "objects-arrays", "title": "Objects and Arrays", "description": "Working with objects, arrays, and array methods.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "dom", "title": "DOM Manipulation", "description": "Selecting elements, events, and dynamic content.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "async-js", "title": "Async JavaScript", "description": "Promises, async/await, and fetch API.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "React Basics",
+      "description": "Building with React",
+      "topics": [
+        {"id": "react-intro", "title": "React Introduction", "description": "What is React, JSX, and component-based architecture.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "components", "title": "Components", "description": "Functional components, props, and component composition.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "state", "title": "State Management", "description": "useState hook, state updates, and lifting state up.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "effects", "title": "Effects and Lifecycle", "description": "useEffect hook, side effects, and cleanup.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "routing", "title": "React Router", "description": "Client-side routing, navigation, and route parameters.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Advanced React",
+      "description": "Advanced React patterns",
+      "topics": [
+        {"id": "context", "title": "Context API", "description": "Sharing state across components without prop drilling.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "custom-hooks", "title": "Custom Hooks", "description": "Creating reusable custom hooks.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "performance", "title": "Performance Optimization", "description": "Memoization, useMemo, useCallback, and code splitting.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []},
+        {"id": "testing", "title": "Testing React", "description": "Unit testing, component testing with Jest and React Testing Library.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "state-management", "title": "State Management", "description": "Redux, Zustand, and global state management.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Modern Web Development",
+      "description": "Tools and best practices",
+      "topics": [
+        {"id": "build-tools", "title": "Build Tools", "description": "Webpack, Vite, and module bundlers.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "api-integration", "title": "API Integration", "description": "REST APIs, GraphQL, and data fetching patterns.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "authentication", "title": "Authentication", "description": "JWT, OAuth, and secure authentication flows.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "deployment", "title": "Deployment", "description": "Deploying React apps, CI/CD, and hosting platforms.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "best-practices", "title": "Best Practices", "description": "Code organization, accessibility, and SEO.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    }
+  ]
+}
+

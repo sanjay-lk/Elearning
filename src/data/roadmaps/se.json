@@ -1,0 +1,66 @@
+{
+  "subjectId": "se",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Software Engineering Basics",
+      "description": "Introduction to software development",
+      "topics": [
+        {"id": "se-intro", "title": "Introduction to SE", "description": "What is software engineering, software crisis, and importance.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "sdlc", "title": "Software Development Life Cycle", "description": "Phases of SDLC: planning, design, development, testing, deployment.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "process-models", "title": "Process Models", "description": "Waterfall, iterative, spiral, and agile models.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "requirements", "title": "Requirements Engineering", "description": "Gathering, analyzing, and documenting requirements.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "specification", "title": "Software Specification", "description": "Functional and non-functional requirements, SRS document.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Software Design",
+      "description": "Design principles and patterns",
+      "topics": [
+        {"id": "design-principles", "title": "Design Principles", "description": "SOLID principles, DRY, KISS, and YAGNI.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "design-patterns-se", "title": "Design Patterns", "description": "Creational, structural, and behavioral patterns.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "uml", "title": "UML Diagrams", "description": "Class diagrams, sequence diagrams, use case diagrams.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "architecture", "title": "Software Architecture", "description": "MVC, layered, microservices, and monolithic architectures.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "refactoring", "title": "Code Refactoring", "description": "Improving code quality without changing functionality.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Testing and Quality",
+      "description": "Software testing methodologies",
+      "topics": [
+        {"id": "testing-intro", "title": "Testing Fundamentals", "description": "Types of testing, test cases, and test plans.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "unit-testing", "title": "Unit Testing", "description": "Testing individual components, test-driven development.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "integration-testing", "title": "Integration Testing", "description": "Testing component interactions and interfaces.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "system-testing", "title": "System Testing", "description": "End-to-end testing, acceptance testing.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "quality-assurance", "title": "Quality Assurance", "description": "QA processes, code reviews, and quality metrics.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Project Management",
+      "description": "Managing software projects",
+      "topics": [
+        {"id": "project-planning", "title": "Project Planning", "description": "Estimating effort, scheduling, and resource allocation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "risk-management", "title": "Risk Management", "description": "Identifying, analyzing, and mitigating project risks.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "agile", "title": "Agile Methodology", "description": "Scrum, Kanban, sprints, and user stories.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "version-control", "title": "Version Control", "description": "Git, branching strategies, and collaboration workflows.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "ci-cd", "title": "CI/CD", "description": "Continuous Integration and Continuous Deployment.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Advanced Topics",
+      "description": "Modern software engineering practices",
+      "topics": [
+        {"id": "devops", "title": "DevOps", "description": "Development and operations collaboration, automation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "microservices", "title": "Microservices", "description": "Microservices architecture, service communication.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "cloud-computing", "title": "Cloud Computing", "description": "Cloud services, deployment, and scalability.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "security", "title": "Software Security", "description": "Secure coding practices, vulnerability assessment.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "maintenance", "title": "Software Maintenance", "description": "Types of maintenance, legacy systems, and evolution.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    }
+  ]
+}
+

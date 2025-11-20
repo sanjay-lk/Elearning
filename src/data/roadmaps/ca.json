@@ -1,0 +1,66 @@
+{
+  "subjectId": "ca",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Computer Fundamentals",
+      "description": "Basic computer organization",
+      "topics": [
+        {"id": "ca-intro", "title": "Introduction to CA", "description": "What is computer architecture, organization vs architecture.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "number-systems", "title": "Number Systems", "description": "Binary, octal, hexadecimal, and number conversions.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "boolean-algebra", "title": "Boolean Algebra", "description": "Logic gates, truth tables, and Boolean expressions.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "combinational-circuits", "title": "Combinational Circuits", "description": "Adders, multiplexers, decoders, and encoders.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "sequential-circuits", "title": "Sequential Circuits", "description": "Flip-flops, registers, and counters.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Instruction Set Architecture",
+      "description": "CPU instruction formats",
+      "topics": [
+        {"id": "isa-intro", "title": "ISA Introduction", "description": "Instruction formats, addressing modes, and instruction types.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "risc-cisc", "title": "RISC vs CISC", "description": "Reduced vs Complex Instruction Set Computers.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "instruction-execution", "title": "Instruction Execution", "description": "Fetch, decode, execute cycle, and instruction pipeline.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "addressing-modes", "title": "Addressing Modes", "description": "Immediate, direct, indirect, and indexed addressing.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "assembly", "title": "Assembly Language", "description": "Assembly programming basics and instruction syntax.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "CPU Design",
+      "description": "Processor architecture",
+      "topics": [
+        {"id": "cpu-organization", "title": "CPU Organization", "description": "ALU, control unit, registers, and CPU components.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "pipelining", "title": "Pipelining", "description": "Instruction pipelining, hazards, and pipeline optimization.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "superscalar", "title": "Superscalar Processors", "description": "Multiple instruction execution, out-of-order execution.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []},
+        {"id": "multicore", "title": "Multicore Processors", "description": "Parallel processing, cores, and multithreading.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []},
+        {"id": "performance", "title": "Performance Metrics", "description": "CPI, MIPS, execution time, and performance evaluation.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Memory Systems",
+      "description": "Memory hierarchy and organization",
+      "topics": [
+        {"id": "memory-hierarchy", "title": "Memory Hierarchy", "description": "Cache, RAM, secondary storage, and memory levels.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "cache-memory", "title": "Cache Memory", "description": "Cache organization, mapping techniques, and replacement policies.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "virtual-memory-ca", "title": "Virtual Memory", "description": "Paging, segmentation, and address translation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "main-memory", "title": "Main Memory", "description": "DRAM, SRAM, memory modules, and memory controllers.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "memory-management", "title": "Memory Management", "description": "Allocation strategies and memory protection.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "I/O Systems",
+      "description": "Input/output organization",
+      "topics": [
+        {"id": "io-organization", "title": "I/O Organization", "description": "I/O devices, controllers, and I/O operations.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "io-interface", "title": "I/O Interface", "description": "Programmed I/O, interrupt-driven I/O, and DMA.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "buses", "title": "Buses", "description": "System bus, address bus, data bus, and bus protocols.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "interrupts", "title": "Interrupts", "description": "Interrupt handling, interrupt vectors, and priority.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "storage-devices", "title": "Storage Devices", "description": "Hard drives, SSDs, and storage interfaces.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    }
+  ]
+}
+

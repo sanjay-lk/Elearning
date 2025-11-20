@@ -1,0 +1,66 @@
+{
+  "subjectId": "ml",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "ML Fundamentals",
+      "description": "Introduction to machine learning",
+      "topics": [
+        {"id": "ml-intro", "title": "Introduction to ML", "description": "What is machine learning, types of learning, applications.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "supervised-learning", "title": "Supervised Learning", "description": "Classification and regression problems, labeled data.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "unsupervised-learning", "title": "Unsupervised Learning", "description": "Clustering, dimensionality reduction, unlabeled data.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "reinforcement-learning", "title": "Reinforcement Learning", "description": "Agent-environment interaction, rewards, and policies.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "data-preprocessing", "title": "Data Preprocessing", "description": "Cleaning, normalization, feature scaling, and encoding.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Regression",
+      "description": "Predicting continuous values",
+      "topics": [
+        {"id": "linear-regression", "title": "Linear Regression", "description": "Simple and multiple linear regression, cost function.", "difficulty": "Beginner", "estimatedTime": 50, "resources": []},
+        {"id": "polynomial-regression", "title": "Polynomial Regression", "description": "Non-linear relationships using polynomial features.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "ridge-lasso", "title": "Ridge and Lasso Regression", "description": "Regularization techniques to prevent overfitting.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "evaluation-regression", "title": "Regression Evaluation", "description": "MSE, RMSE, MAE, and R-squared metrics.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "gradient-descent", "title": "Gradient Descent", "description": "Optimization algorithm for finding model parameters.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Classification",
+      "description": "Categorizing data into classes",
+      "topics": [
+        {"id": "logistic-regression", "title": "Logistic Regression", "description": "Binary and multiclass classification using logistic function.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "decision-trees", "title": "Decision Trees", "description": "Tree-based classification, entropy, and information gain.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "random-forest", "title": "Random Forest", "description": "Ensemble method using multiple decision trees.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "svm", "title": "Support Vector Machines", "description": "SVM for classification, kernels, and hyperplanes.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "evaluation-classification", "title": "Classification Evaluation", "description": "Accuracy, precision, recall, F1-score, confusion matrix.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Neural Networks",
+      "description": "Introduction to deep learning",
+      "topics": [
+        {"id": "neural-networks-intro", "title": "Neural Networks Introduction", "description": "Perceptrons, neurons, activation functions.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "backpropagation", "title": "Backpropagation", "description": "Training neural networks, gradient computation.", "difficulty": "Advanced", "estimatedTime": 60, "resources": []},
+        {"id": "deep-networks", "title": "Deep Neural Networks", "description": "Multi-layer networks, deep learning architectures.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []},
+        {"id": "cnn", "title": "Convolutional Neural Networks", "description": "CNNs for image processing, convolution, pooling.", "difficulty": "Advanced", "estimatedTime": 65, "resources": []},
+        {"id": "overfitting", "title": "Overfitting and Regularization", "description": "Dropout, early stopping, and data augmentation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Advanced ML Topics",
+      "description": "Clustering and advanced techniques",
+      "topics": [
+        {"id": "k-means", "title": "K-Means Clustering", "description": "Unsupervised clustering algorithm, centroid calculation.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "hierarchical-clustering", "title": "Hierarchical Clustering", "description": "Agglomerative and divisive clustering methods.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "pca", "title": "Principal Component Analysis", "description": "Dimensionality reduction technique.", "difficulty": "Advanced", "estimatedTime": 55, "resources": []},
+        {"id": "cross-validation", "title": "Cross-Validation", "description": "K-fold cross-validation, train-test split.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "hyperparameter-tuning", "title": "Hyperparameter Tuning", "description": "Grid search, random search, and optimization.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    }
+  ]
+}
+

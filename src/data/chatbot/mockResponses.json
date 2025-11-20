@@ -1,0 +1,7 @@
+{
+  "default": "I'm here to help you learn! Ask me anything about the current topic.",
+  "arrays-basics": "Arrays are fundamental data structures that store elements in contiguous memory locations. They allow O(1) access by index but have fixed size. Would you like to know more about array operations?",
+  "binary-search": "Binary search is an efficient O(log n) algorithm for finding elements in sorted arrays. It works by repeatedly dividing the search space in half. Need help with implementation?",
+  "general": "I can help explain concepts, provide examples, and clarify doubts. What would you like to know?"
+}
+

@@ -1,0 +1,66 @@
+{
+  "subjectId": "cn",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Network Fundamentals",
+      "description": "Basic networking concepts and protocols",
+      "topics": [
+        {"id": "network-intro", "title": "Introduction to Networks", "description": "Network types, topologies, and network architecture.", "difficulty": "Beginner", "estimatedTime": 30, "resources": []},
+        {"id": "osi-model", "title": "OSI Model", "description": "Seven layers of OSI model and their functions.", "difficulty": "Beginner", "estimatedTime": 40, "resources": []},
+        {"id": "tcp-ip", "title": "TCP/IP Model", "description": "TCP/IP protocol suite and its layers.", "difficulty": "Beginner", "estimatedTime": 45, "resources": []},
+        {"id": "physical-layer", "title": "Physical Layer", "description": "Transmission media, signals, and encoding.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "data-link", "title": "Data Link Layer", "description": "Framing, error detection, and flow control.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Network Layer",
+      "description": "Routing and IP addressing",
+      "topics": [
+        {"id": "ip-addressing", "title": "IP Addressing", "description": "IPv4, subnetting, CIDR, and IPv6 basics.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "routing", "title": "Routing Algorithms", "description": "Distance vector, link state, and path vector routing.", "difficulty": "Intermediate", "estimatedTime": 60, "resources": []},
+        {"id": "routers", "title": "Routers and Routing", "description": "Router architecture and routing tables.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "icmp", "title": "ICMP Protocol", "description": "Internet Control Message Protocol and its uses.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "multicast", "title": "Multicast Routing", "description": "Multicast addressing and routing protocols.", "difficulty": "Advanced", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Transport Layer",
+      "description": "TCP and UDP protocols",
+      "topics": [
+        {"id": "udp", "title": "UDP Protocol", "description": "User Datagram Protocol, its features and applications.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "tcp", "title": "TCP Protocol", "description": "Transmission Control Protocol, connection management.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "tcp-congestion", "title": "TCP Congestion Control", "description": "Congestion control algorithms and flow control.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "tcp-reliability", "title": "TCP Reliability", "description": "Error detection, retransmission, and sequencing.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "sctp", "title": "SCTP Protocol", "description": "Stream Control Transmission Protocol overview.", "difficulty": "Advanced", "estimatedTime": 40, "resources": []}
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Application Layer",
+      "description": "Network applications and protocols",
+      "topics": [
+        {"id": "dns", "title": "DNS Protocol", "description": "Domain Name System, name resolution, and DNS records.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "http", "title": "HTTP/HTTPS", "description": "Hypertext Transfer Protocol and secure HTTP.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "email", "title": "Email Protocols", "description": "SMTP, POP3, and IMAP protocols.", "difficulty": "Intermediate", "estimatedTime": 40, "resources": []},
+        {"id": "ftp", "title": "FTP Protocol", "description": "File Transfer Protocol and its modes.", "difficulty": "Beginner", "estimatedTime": 35, "resources": []},
+        {"id": "p2p", "title": "P2P Applications", "description": "Peer-to-peer networks and BitTorrent protocol.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []}
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Network Security",
+      "description": "Security protocols and network protection",
+      "topics": [
+        {"id": "cryptography", "title": "Cryptography Basics", "description": "Symmetric and asymmetric encryption, hashing.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []},
+        {"id": "ssl-tls", "title": "SSL/TLS", "description": "Secure Sockets Layer and Transport Layer Security.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "firewall", "title": "Firewalls", "description": "Packet filtering, stateful inspection, and proxy firewalls.", "difficulty": "Intermediate", "estimatedTime": 45, "resources": []},
+        {"id": "vpn", "title": "VPN", "description": "Virtual Private Networks and tunneling protocols.", "difficulty": "Intermediate", "estimatedTime": 50, "resources": []},
+        {"id": "network-attacks", "title": "Network Attacks", "description": "DDoS, man-in-the-middle, and other network threats.", "difficulty": "Intermediate", "estimatedTime": 55, "resources": []}
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,249 @@
+{
+  "subjectId": "dsa",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "Introduction to Data Structures",
+      "description": "Fundamental concepts and basic data structures",
+      "topics": [
+        {
+          "id": "arrays-basics",
+          "title": "Arrays Basics",
+          "description": "Introduction to arrays, memory layout, and basic operations. Learn how arrays store data in contiguous memory locations.",
+          "difficulty": "Beginner",
+          "estimatedTime": 30,
+          "resources": []
+        },
+        {
+          "id": "linked-lists",
+          "title": "Linked Lists",
+          "description": "Understanding singly and doubly linked lists, their operations, and when to use them.",
+          "difficulty": "Beginner",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "stacks",
+          "title": "Stacks",
+          "description": "LIFO data structure, implementation, and applications like expression evaluation.",
+          "difficulty": "Beginner",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "queues",
+          "title": "Queues",
+          "description": "FIFO data structure, circular queues, and priority queues.",
+          "difficulty": "Beginner",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "trees-intro",
+          "title": "Introduction to Trees",
+          "description": "Tree terminology, binary trees, and tree traversal methods.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "binary-search-trees",
+          "title": "Binary Search Trees",
+          "description": "BST properties, insertion, deletion, and search operations.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 60,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module2",
+      "title": "Advanced Data Structures",
+      "description": "Complex data structures for efficient problem solving",
+      "topics": [
+        {
+          "id": "heaps",
+          "title": "Heaps",
+          "description": "Min-heap, max-heap, heapify operations, and heap sort algorithm.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "hash-tables",
+          "title": "Hash Tables",
+          "description": "Hash functions, collision resolution, and hash table implementation.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "graphs-intro",
+          "title": "Introduction to Graphs",
+          "description": "Graph representation, adjacency matrix, and adjacency list.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "graph-traversal",
+          "title": "Graph Traversal",
+          "description": "BFS and DFS algorithms, their applications and implementations.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 60,
+          "resources": []
+        },
+        {
+          "id": "trie",
+          "title": "Trie Data Structure",
+          "description": "Trie implementation, prefix matching, and autocomplete applications.",
+          "difficulty": "Advanced",
+          "estimatedTime": 50,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module3",
+      "title": "Sorting Algorithms",
+      "description": "Various sorting techniques and their complexity analysis",
+      "topics": [
+        {
+          "id": "bubble-sort",
+          "title": "Bubble Sort",
+          "description": "Simple sorting algorithm with O(n²) time complexity.",
+          "difficulty": "Beginner",
+          "estimatedTime": 30,
+          "resources": []
+        },
+        {
+          "id": "merge-sort",
+          "title": "Merge Sort",
+          "description": "Divide and conquer approach with O(n log n) time complexity.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "quick-sort",
+          "title": "Quick Sort",
+          "description": "Efficient sorting algorithm using partitioning strategy.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "heap-sort",
+          "title": "Heap Sort",
+          "description": "Sorting using heap data structure.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "counting-sort",
+          "title": "Counting Sort",
+          "description": "Linear time sorting for integers with limited range.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 40,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module4",
+      "title": "Searching Algorithms",
+      "description": "Efficient searching techniques",
+      "topics": [
+        {
+          "id": "linear-search",
+          "title": "Linear Search",
+          "description": "Simple sequential search algorithm.",
+          "difficulty": "Beginner",
+          "estimatedTime": 25,
+          "resources": []
+        },
+        {
+          "id": "binary-search",
+          "title": "Binary Search",
+          "description": "Efficient O(log n) search algorithm for sorted arrays.",
+          "difficulty": "Beginner",
+          "estimatedTime": 40,
+          "resources": []
+        },
+        {
+          "id": "depth-first-search",
+          "title": "Depth-First Search",
+          "description": "DFS algorithm for graph and tree traversal.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "breadth-first-search",
+          "title": "Breadth-First Search",
+          "description": "BFS algorithm for level-order traversal and shortest path.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 50,
+          "resources": []
+        },
+        {
+          "id": "a-star",
+          "title": "A* Search Algorithm",
+          "description": "Heuristic search algorithm for pathfinding.",
+          "difficulty": "Advanced",
+          "estimatedTime": 60,
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "module5",
+      "title": "Dynamic Programming",
+      "description": "Optimization technique for solving complex problems",
+      "topics": [
+        {
+          "id": "dp-intro",
+          "title": "Introduction to DP",
+          "description": "Understanding memoization, tabulation, and overlapping subproblems.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 45,
+          "resources": []
+        },
+        {
+          "id": "fibonacci-dp",
+          "title": "Fibonacci with DP",
+          "description": "Classic example of dynamic programming optimization.",
+          "difficulty": "Beginner",
+          "estimatedTime": 30,
+          "resources": []
+        },
+        {
+          "id": "knapsack",
+          "title": "0/1 Knapsack Problem",
+          "description": "Solving the classic knapsack problem using dynamic programming.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 60,
+          "resources": []
+        },
+        {
+          "id": "longest-common-subsequence",
+          "title": "Longest Common Subsequence",
+          "description": "LCS problem and its DP solution.",
+          "difficulty": "Intermediate",
+          "estimatedTime": 55,
+          "resources": []
+        },
+        {
+          "id": "edit-distance",
+          "title": "Edit Distance",
+          "description": "Minimum operations to convert one string to another.",
+          "difficulty": "Advanced",
+          "estimatedTime": 60,
+          "resources": []
+        }
+      ]
+    }
+  ]
+}
+

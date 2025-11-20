@@ -1,0 +1,33 @@
+[
+  {
+    "question": "What is the time complexity of binary search?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": 1,
+    "explanation": "Binary search divides the search space in half at each step, resulting in O(log n) time complexity."
+  },
+  {
+    "question": "What is a prerequisite for binary search?",
+    "options": ["Array must be sorted", "Array must be unsorted", "Array must have unique elements", "Array must be of even length"],
+    "answer": 0,
+    "explanation": "Binary search requires the array to be sorted in ascending or descending order to work correctly."
+  },
+  {
+    "question": "What is the space complexity of iterative binary search?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 0,
+    "explanation": "Iterative binary search uses constant extra space, only a few variables, so it's O(1)."
+  },
+  {
+    "question": "In binary search, what is the worst-case number of comparisons for an array of size n?",
+    "options": ["n", "log₂(n)", "n/2", "n²"],
+    "answer": 1,
+    "explanation": "In the worst case, binary search requires log₂(n) comparisons to find an element or determine it doesn't exist."
+  },
+  {
+    "question": "Which of the following is NOT a step in binary search?",
+    "options": ["Compare target with middle element", "Divide array in half", "Search both halves simultaneously", "Repeat on relevant half"],
+    "answer": 2,
+    "explanation": "Binary search only searches one half at a time based on the comparison, not both halves simultaneously."
+  }
+]
+
